@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="PL">
+	<head>
+		<meta charset="UTF-8">
+		<title>Jednostki względne</title>
+	</head>
+	<body>
+		<h1>Jesdnostki względne</h1>
+		<a href="../index.html">Powrót</a>
+		<p>Jednostki względne w CSS są fundamentem tworzenia responsywnych (dostosowujących się do różnych ekranów) stron internetowych. Ich główną cechą jest to, że ich ostateczna wartość (w pikselach) zależy od innej, zmiennej wartości — kontekstu.</p>
+		<p>Podział jednostek względnych:</p>
+		<ol>
+			<li>Jednostki zależne od czcionki
+				<dl>
+					<dt>em</dt>
+					<dd>1em jest równe obliczonemu rozmiarowi czcionki elementu rodzica.</dd>
+					<dt>rem</dt>
+					<dd>1rem jest zawsze równe rozmiarowi czcionki głównego elementu dokumentu (<html>)</dd>
+					<dt>ex</dt>
+					<dd>Względna do wysokości litery "x" (bez ogonka) aktualnej czcionki</dd>
+					<dt>ch</dt>
+					<dd>Względna do szerokości glifu "0" (zera) aktualnej czcionki.</dd>
+				</dl>
+			</li>
+			<li>Jednostki zależne od obszaru widoku
+				<dl>
+					<dt>vw</dt>
+					<dd>1vw to jeden procent (1%) szerokości aktualnego obszaru widoku (okna przeglądarki).</dd>
+					<dt>vh</dt>
+					<dd>1vh = 1% wysokości okna przeglądarki.</dd>
+					<dt>vmin</dt>
+					<dd>mniejsza z wartości: 1vw lub 1vh.</dd>
+					<dt>vmax</dt>
+					<dd>większa z wartości: 1vw lub 1vh.</dd>
+				</dl>
+			</li>
+			<li>Jednostka procentowa - w CSS to wartość względna, która określa część (procent) danej właściwości w odniesieniu do wartości elementu nadrzędnego lub określonego kontekstu.
+Oznacza to, że wartość procentowa zależy od innej wartości, a nie jest stałą liczbą.</li>
+		</ol>
+	</body>
+</html>
